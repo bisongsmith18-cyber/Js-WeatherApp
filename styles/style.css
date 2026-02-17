@@ -1,6 +1,6 @@
 * {
   box-sizing: border-box;
-  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
 }
 
 body {
@@ -11,7 +11,7 @@ body {
   align-items: center;
   background: linear-gradient(to right, #1f4037, #99f2c8);
   transition: background 0.4s ease;
-  padding: 10px; /* ensures padding on small screens */
+  padding: 10px;
 }
 
 .sunny {
@@ -63,7 +63,7 @@ button {
   border: none;
   cursor: pointer;
   background: #1f4037;
-  color: #ffffff;
+  color: #fff;
   font-size: 0.85rem;
 }
 
@@ -83,7 +83,7 @@ button:hover {
 
 /* MAIN WEATHER SECTION */
 .weather img {
-  width: 60px;  /* smaller for mobile */
+  width: 60px; /* smaller for mobile */
   height: 60px;
   margin-bottom: 4px;
 }
@@ -105,14 +105,16 @@ button:hover {
 
 .forecast-card {
   flex: 0 0 auto;
-  width: 60px;   /* compact width */
+  width: 60px; /* compact width */
   padding: 6px 4px;
   background: #f0f0f0;
   border-radius: 10px;
   text-align: center;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 5px rgb(0 0 0 / 10%);
   scroll-snap-align: start;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
   font-size: 0.8rem;
 }
 
@@ -124,7 +126,7 @@ button:hover {
 
 .forecast-card:hover {
   transform: scale(1.05);
-  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  box-shadow: 0 5px 10px rgb(0 0 0 / 15%);
 }
 
 /* SCROLLBAR STYLING */
@@ -133,7 +135,7 @@ button:hover {
 }
 
 .forecast-row::-webkit-scrollbar-thumb {
-  background: rgba(0,0,0,0.2);
+  background: rgb(0 0 0 / 20%);
   border-radius: 3px;
 }
 
