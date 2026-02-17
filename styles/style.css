@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #1f4037, #99f2c8);
+  transition: background 0.4s ease;
+  padding: 10px; /* ensures padding on small screens */
+}
+
+.sunny {
+  background: linear-gradient(to right, #fceabb, #f8b500);
+}
+
+.cloudy {
+  background: linear-gradient(to right, #bdc3c7, #2c3e50);
+}
+
+.rainy {
+  background: linear-gradient(to right, #314755, #26a0da);
+}
+
+.snowy {
+  background: linear-gradient(to right, #e6dada, #274046);
+}
+
+/* HEADINGS */
+h1 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+/* SEARCH INPUT */
+.search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #1f4037;
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.toggle {
+  margin-bottom: 6px;
+  background: #444;
+}
+
+.clear {
+  background: #c0392b;
+  margin-bottom: 8px;
+}
+
+/* MAIN WEATHER SECTION */
+.weather img {
+  width: 60px;  /* smaller for mobile */
+  height: 60px;
+  margin-bottom: 4px;
+}
+
+.weather p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+/* FORECAST ROWS */
+.forecast-row {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 6px 0;
+  margin-bottom: 12px;
+  scroll-snap-type: x mandatory;
+}
+
+.forecast-card {
+  flex: 0 0 auto;
+  width: 60px;   /* compact width */
+  padding: 6px 4px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  scroll-snap-align: start;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-size: 0.8rem;
+}
+
+.forecast-card img {
+  width: 35px;
+  height: 35px;
+  margin: 2px 0;
+}
+
+.forecast-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+/* SCROLLBAR STYLING */
+.forecast-row::-webkit-scrollbar {
+  height: 5px;
+}
+
+.forecast-row::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.2);
+  border-radius: 3px;
+}
+
+.forecast-row::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* HIDDEN & ERROR */
+.hidden {
+  display: none;
+}
+
+.error {
+  color: #c0392b;
+  margin: 6px 0;
+  font-size: 0.85rem;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 360px) {
+  .app {
+    padding: 12px;
+    max-width: 100%;
+  }
+
+  input {
+    font-size: 0.85rem;
+    padding: 6px;
+  }
+
+  button {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  .forecast-card {
+    width: 55px;
+    padding: 5px 3px;
+    font-size: 0.75rem;
+  }
+
+  .forecast-card img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .weather img {
+    width: 50px;
+    height: 50px;
+  }
+}

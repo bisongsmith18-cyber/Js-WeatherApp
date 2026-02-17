@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+
+  <main class="app">
+    <h1>Weather App</h1>
+
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <button id="toggleTemp" class="toggle">Switch °C / °F</button>
+    <button id="clearCity" class="clear">Clear saved city</button>
+
+    <p id="error" class="error"></p>
+
+    <section id="weather" class="weather hidden">
+      <h2 id="city"></h2>
+      <img id="icon" alt="Weather icon" />
+      <p id="temperature"></p>
+      <p id="description"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+    </section>
+
+    <section id="forecast" class="forecast">
+      <h3>Hourly Forecast</h3>
+      <div id="hourly" class="forecast-row"></div>
+
+      <h3>5-Day Forecast</h3>
+      <div id="daily" class="forecast-row"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
