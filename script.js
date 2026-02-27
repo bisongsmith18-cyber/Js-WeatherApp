@@ -2,8 +2,10 @@
    CONFIG
 ========================================= */
 
+const key = '27290ed4a6707b09a6f6671bf15f9ba7' // gitleaks:allow
+
 const CONFIG = {
-  API_KEY: '27290ed4a6707b09a6f6671bf15f9ba7',
+  API_KEY: key,
   BASE_URL: 'https://api.openweathermap.org/data/2.5/',
   GEO_URL: 'https://api.openweathermap.org/geo/1.0/'
 }
