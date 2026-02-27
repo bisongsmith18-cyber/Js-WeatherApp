@@ -120,7 +120,6 @@ function renderCurrent (data) {
   UI.weatherSection.classList.remove('hidden')
 
   UI.weatherSection.classList.remove('fade-in')
-  UI.weatherSection.offsetWidth
   UI.weatherSection.classList.add('fade-in')
 
   UI.city.textContent = data.name
