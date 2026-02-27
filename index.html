@@ -1,43 +1,75 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Weather App</title>
-    <link rel="stylesheet" href="styles/style.css" />
-  </head>
-  <body>
-    <main class="app">
-      <h1>Weather App</h1>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body body::before>
 
-      <div class="search">
-        <input type="text" id="city-input" placeholder="Enter city name" />
-        <button id="search-btn">Search</button>
+  <main class="app">
+
+    <!-- HEADER -->
+    <header class="app-header">
+      <h1>Weather</h1>
+      <p class="subtitle">Minimal. Clean. Premium.</p>
+    </header>
+
+    <!-- SEARCH -->
+    <form id="search-form" class="search" autocomplete="off">
+      <div class="search-wrapper">
+        <input 
+          type="text"
+          id="city-input"
+          placeholder="Search city..."
+          required
+        />
+        <ul id="autocomplete-list" class="autocomplete"></ul>
       </div>
 
-      <button id="toggle-temp" class="toggle">Switch °C / °F</button>
-      <button id="clear-city" class="clear">Clear saved city</button>
+      <button type="submit">Search</button>
+    </form>
 
-      <p id="error" class="error"></p>
+    <!-- CONTROLS -->
+    <div class="controls">
+      <button type="button" id="toggle-temp">°C / °F</button>
+      <button type="button" id="detect-location">My Location</button>
+    </div>
 
-      <section id="weather" class="weather hidden">
-        <h2 id="city"></h2>
+    <!-- ERROR -->
+    <p id="error" class="error" aria-live="polite"></p>
+
+    <!-- CURRENT WEATHER -->
+    <section id="weather" class="weather hidden">
+      <div class="weather-main">
         <img id="icon" alt="Weather icon" />
-        <p id="temperature"></p>
+        <h2 id="city"></h2>
+        <h3 id="temperature"></h3>
         <p id="description"></p>
+      </div>
+
+      <div class="weather-details">
         <p id="humidity"></p>
         <p id="wind"></p>
-      </section>
+      </div>
+    </section>
 
-      <section id="forecast" class="forecast">
-        <h3>Hourly Forecast</h3>
+    <!-- FORECAST -->
+    <section class="forecast">
+      <div class="forecast-block">
+        <h4>Hourly</h4>
         <div id="hourly" class="forecast-row"></div>
+      </div>
 
-        <h3>5-Day Forecast</h3>
+      <div class="forecast-block">
+        <h4>5 Days</h4>
         <div id="daily" class="forecast-row"></div>
-      </section>
-    </main>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
