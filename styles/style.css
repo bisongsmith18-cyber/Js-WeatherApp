@@ -1,0 +1,287 @@
+/* =========================
+   ROOT ACCENT COLOR
+========================= */
+
+:root {
+  --accent: #202124;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://images.unsplash.com/photo-1499346030926-9a72daac6c63");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 35%);
+  backdrop-filter: blur(6px);
+}
+
+/* =========================
+   APP
+========================= */
+
+.app {
+  position: relative;
+  z-index: 1;
+  width: 95%;
+  max-width: 420px;
+  padding: 25px;
+  border-radius: 25px;
+  background: rgb(255 255 255 / 15%);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 40px rgb(0 0 0 / 30%);
+  color: rgb(51 52 53);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #202124;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: #5f6368;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search {
+  display: flex;
+  gap: 8px;
+}
+
+.search-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.search input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 24px;
+  border: none;
+  background: white;
+  font-size: 0.95rem;
+  box-shadow: 0 1px 6px rgb(0 0 0 / 8%);
+  outline: none;
+}
+
+.search button {
+  padding: 14px 18px;
+  border-radius: 24px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+/* =========================
+   AUTOCOMPLETE
+========================= */
+
+.autocomplete {
+  position: absolute;
+  top: 105%;
+  left: 0;
+  width: 100%;
+  background: white;
+  border-radius: 16px;
+  list-style: none;
+  box-shadow: 0 5px 15px rgb(0 0 0 / 8%);
+  overflow: hidden;
+  z-index: 10;
+}
+
+.autocomplete li {
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.autocomplete li:hover {
+  background: #f1f3f4;
+}
+
+/* =========================
+   CONTROLS
+========================= */
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.controls button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: white;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 8%);
+  cursor: pointer;
+}
+
+/* =========================
+   WEATHER
+========================= */
+
+.weather {
+  margin-top: 36px;
+  text-align: center;
+}
+
+.weather-main img {
+  width: 90px;
+}
+
+#city {
+  margin-top: 8px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+#temperature {
+  font-size: 3rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+#description {
+  font-size: 0.95rem;
+  color: #5f6368;
+}
+
+.weather-details {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: #5f6368;
+}
+
+/* =========================
+   FORECAST
+========================= */
+
+.forecast-row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 10px 0 20px;
+  scroll-snap-type: x mandatory;
+}
+
+.forecast-card {
+  flex: 0 0 auto;
+  min-width: 75px;
+  padding: 12px 10px;
+  border-radius: 18px;
+  background: rgb(255 255 255 / 18%);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  scroll-snap-align: start;
+  color: white;
+  font-size: 0.85rem;
+  border: 1px solid rgb(255 255 255 / 25%);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.forecast-card:hover {
+  transform: scale(1.05);
+  background: rgb(255 255 255 / 28%);
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.error {
+  margin-top: 12px;
+  color: #d93025;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================
+   FADE ANIMATION
+========================= */
+
+.fade-in {
+  animation: fade-in 0.5s ease forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   BOTTOM NAV
+========================= */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  box-shadow: 0 -2px 10px rgb(0 0 0 / 5%);
+}
+
+.nav-item {
+  border: none;
+  background: none;
+  font-size: 0.8rem;
+  color: #5f6368;
+}
+
+.nav-item.active {
+  color: var(--accent);
+  font-weight: 600;
+}
