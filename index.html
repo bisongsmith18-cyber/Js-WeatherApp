@@ -6,7 +6,8 @@
   <title>Weather App</title>
   <link rel="stylesheet" href="styles/style.css" />
 </head>
-<body body::before>
+
+<body>
 
   <main class="app">
 
@@ -28,13 +29,18 @@
         <ul id="autocomplete-list" class="autocomplete"></ul>
       </div>
 
-      <button type="submit">Search</button>
+      <button type="submit" class="search-btn">Search</button>
     </form>
 
     <!-- CONTROLS -->
     <div class="controls">
-      <button type="button" id="toggle-temp">°C / °F</button>
-      <button type="button" id="detect-location">My Location</button>
+      <button type="button" id="toggle-temp">
+        °C / °F
+      </button>
+
+      <button type="button" id="detect-location">
+        My Location
+      </button>
     </div>
 
     <!-- ERROR -->
@@ -42,6 +48,7 @@
 
     <!-- CURRENT WEATHER -->
     <section id="weather" class="weather hidden">
+
       <div class="weather-main">
         <img id="icon" alt="Weather icon" />
         <h2 id="city"></h2>
@@ -53,10 +60,12 @@
         <p id="humidity"></p>
         <p id="wind"></p>
       </div>
+
     </section>
 
     <!-- FORECAST -->
     <section class="forecast">
+
       <div class="forecast-block">
         <h4>Hourly</h4>
         <div id="hourly" class="forecast-row"></div>
@@ -66,10 +75,12 @@
         <h4>5 Days</h4>
         <div id="daily" class="forecast-row"></div>
       </div>
+
     </section>
 
   </main>
 
   <script src="script.js"></script>
+
 </body>
 </html>

@@ -1,4 +1,4 @@
-# Weather App 
+# Weather App
 
 A modern, responsive weather app that displays current weather and forecasts. Built with HTML, CSS, and JavaScript, it uses the OpenWeatherMap API to fetch real-time weather data for any city. The app is mobile-friendly, features horizontal scrolling forecasts, and allows users to toggle between Celsius and Fahrenheit.
 

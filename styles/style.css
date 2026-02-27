@@ -22,20 +22,20 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image: url('https://images.unsplash.com/photo-1499346030926-9a72daac6c63');
+  background-image: url("https://images.unsplash.com/photo-1499346030926-9a72daac6c63");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   position: relative;
   font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
 
-  body::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.35);
-    backdrop-filter: blur(6px);
-  }
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 35%);
+  backdrop-filter: blur(6px);
 }
 
 /* =========================
@@ -45,18 +45,14 @@ body {
 .app {
   position: relative;
   z-index: 1;
-
   width: 95%;
   max-width: 420px;
   padding: 25px;
   border-radius: 25px;
-
-  background: rgba(255, 255, 255, 0.15);
+  background: rgb(255 255 255 / 15%);
   backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-  color: rgb(51, 52, 53);
+  box-shadow: 0 20px 40px rgb(0 0 0 / 30%);
+  color: rgb(51 52 53);
 }
 
 /* =========================
@@ -100,7 +96,7 @@ body {
   border: none;
   background: white;
   font-size: 0.95rem;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 6px rgb(0 0 0 / 8%);
   outline: none;
 }
 
@@ -125,7 +121,7 @@ body {
   background: white;
   border-radius: 16px;
   list-style: none;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 5px 15px rgb(0 0 0 / 8%);
   overflow: hidden;
   z-index: 10;
 }
@@ -155,7 +151,7 @@ body {
   border-radius: 20px;
   border: none;
   background: white;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 8%);
   cursor: pointer;
 }
 
@@ -199,7 +195,6 @@ body {
    FORECAST
 ========================= */
 
-/* Forecast Container */
 .forecast-row {
   display: flex;
   gap: 12px;
@@ -208,30 +203,24 @@ body {
   scroll-snap-type: x mandatory;
 }
 
-/* Glass Cards */
 .forecast-card {
   flex: 0 0 auto;
   min-width: 75px;
   padding: 12px 10px;
   border-radius: 18px;
-
-  background: rgba(255, 255, 255, 0.18);
+  background: rgb(255 255 255 / 18%);
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-
   text-align: center;
   scroll-snap-align: start;
-
   color: white;
   font-size: 0.85rem;
-
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid rgb(255 255 255 / 25%);
   transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .forecast-card:hover {
   transform: scale(1.05);
-  background: rgba(255, 255, 255, 0.28);
+  background: rgb(255 255 255 / 28%);
 }
 
 /* =========================
@@ -254,15 +243,14 @@ body {
 ========================= */
 
 .fade-in {
-  animation: fadeIn 0.5s ease forwards;
+  animation: fade-in 0.5s ease forwards;
 }
 
-@keyframes fadeIn {
+@keyframes fade-in {
   from {
     opacity: 0;
     transform: translateY(8px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
@@ -282,7 +270,7 @@ body {
   display: flex;
   justify-content: space-around;
   padding: 12px 0;
-  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 -2px 10px rgb(0 0 0 / 5%);
 }
 
 .nav-item {
